@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+<body>
+
+    <h1>Welcome to careerpilot</h1>
+
+    <h2></h2>
+
+    <p>Hello!</p>
+
+    <a href="https://www.google.com">Visit Google</a>
+
+    <br><br>
+
+    <img src="image.jpg" alt="My Image" width="200">
+
+    <br><br>
+
+    <button>Click Me</button>
+
+</body>
+</html>
