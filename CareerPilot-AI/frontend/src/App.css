@@ -1,0 +1,298 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f9fc;
+  color: #172033;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+/* Navigation */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 8%;
+  background: white;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #6558e8;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 14px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  padding: 12px 20px;
+}
+
+.login-btn {
+  background: white;
+  color: #6558e8;
+}
+
+.signup-btn,
+.primary-btn {
+  background: #6558e8;
+  color: white;
+}
+
+/* Hero */
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+  padding: 90px 8%;
+}
+
+.hero-content {
+  max-width: 580px;
+}
+
+.tagline {
+  color: #6558e8;
+  font-weight: bold;
+  font-size: 13px;
+  letter-spacing: 2px;
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5vw, 64px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero h1 span {
+  color: #6558e8;
+}
+
+.description {
+  color: #697386;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.primary-btn {
+  padding: 15px 24px;
+}
+
+.secondary-btn {
+  background: white;
+  border: 1px solid #dddddd;
+  color: #172033;
+}
+
+/* Dashboard Preview */
+
+.preview-card {
+  background: white;
+  padding: 30px;
+  width: 390px;
+  border-radius: 18px;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.07);
+}
+
+.preview-label {
+  color: #8b8fa1;
+  font-size: 11px;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+}
+
+.preview-card h2 {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.score-card {
+  background: #f0efff;
+  padding: 22px;
+  border-radius: 12px;
+}
+
+.score-card p {
+  color: #626779;
+  font-size: 13px;
+}
+
+.score-card h1 {
+  color: #6558e8;
+  font-size: 43px;
+  margin: 10px 0;
+}
+
+.score-note {
+  font-size: 12px !important;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 25px;
+  text-align: center;
+}
+
+.stats h3 {
+  color: #6558e8;
+  font-size: 22px;
+}
+
+.stats p {
+  font-size: 12px;
+  color: #777;
+  margin-top: 5px;
+}
+
+/* Features */
+
+.features {
+  padding: 70px 8%;
+  text-align: center;
+  background: white;
+}
+
+.features h2 {
+  font-size: 32px;
+}
+
+.feature-description {
+  color: #777;
+  margin-top: 12px;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.feature-card {
+  padding: 25px;
+  text-align: left;
+  border: 1px solid #eeeeee;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+}
+
+.feature-card h3 {
+  font-size: 17px;
+  margin-bottom: 15px;
+}
+
+.feature-card p {
+  color: #777;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* Footer */
+
+footer {
+  padding: 40px 8%;
+  text-align: center;
+  background: #171b35;
+  color: white;
+}
+
+footer p {
+  color: #c4c6d4;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+/* Responsive design */
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .preview-card {
+    width: 100%;
+  }
+
+  .feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .nav-links {
+    gap: 10px;
+  }
+
+  .nav-links a,
+  .login-btn {
+    display: none;
+  }
+
+  .hero {
+    padding: 60px 6%;
+  }
+
+  .features {
+    padding: 55px 6%;
+  }
+
+  .feature-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .features h2 {
+    font-size: 25px;
+  }
+}
